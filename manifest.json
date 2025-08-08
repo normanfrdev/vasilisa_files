@@ -1,0 +1,894 @@
+{
+    "UnityCrashHandler64.exe": {
+        "size": 1185136,
+        "sha256": "a7bef35b7aacd1a8fb1b728acc123c0fc4a062e668a610aedebab2737da11cfd"
+    },
+    "UnityPlayer.dll": {
+        "size": 31100784,
+        "sha256": "04e79d026032d908be8cbd9fc96d267285491698d5b298bb562338b959bc499e"
+    },
+    "VASILISA_STANDALONE.exe": {
+        "size": 666624,
+        "sha256": "0b62e9914456f6315d2d5799314c3cdcd398bd59f15ea24662c41a356a4e8669"
+    },
+    "MonoBleedingEdge/EmbedRuntime/mono-2.0-bdwgc.dll": {
+        "size": 7897456,
+        "sha256": "9ee1418e5953f86bf9c582de3a2c4cda72efcdc4337d4c716ed5415b2da86594"
+    },
+    "MonoBleedingEdge/EmbedRuntime/MonoPosixHelper.dll": {
+        "size": 611184,
+        "sha256": "f810a13e781bd71eb8b0312e08be558bd73669db470ed8aeb5c39d34aefb2bd7"
+    },
+    "MonoBleedingEdge/etc/mono/browscap.ini": {
+        "size": 311984,
+        "sha256": "4ddd50f31fb968f30bedefc253a46dc3f2890192d05cdaa9e0a64a056eee807e"
+    },
+    "MonoBleedingEdge/etc/mono/config": {
+        "size": 3815,
+        "sha256": "5776169973a26a387b8b3e5c0f2301a7ab9a6dd7c7d3efa22a96abc47fbf8662"
+    },
+    "MonoBleedingEdge/etc/mono/2.0/DefaultWsdlHelpGenerator.aspx": {
+        "size": 60575,
+        "sha256": "751861040b69ea63a3827507b7c8da9c7f549dc181c1c8af4b7ca78cc97d710a"
+    },
+    "MonoBleedingEdge/etc/mono/2.0/machine.config": {
+        "size": 29066,
+        "sha256": "e91782a27fa39fc6c1d6ee8b08529f5d35052310d0006034b878eb04b8f2af30"
+    },
+    "MonoBleedingEdge/etc/mono/2.0/settings.map": {
+        "size": 2622,
+        "sha256": "49c6160f9d54af4270a3b4e997fc4a8301f79b9e2070118fa46ddbcbbc44f9a2"
+    },
+    "MonoBleedingEdge/etc/mono/2.0/web.config": {
+        "size": 11635,
+        "sha256": "cf2b54339e069b9e42f7d6795eecbf562c50c1011f4ca8f65f578fe52d97ff92"
+    },
+    "MonoBleedingEdge/etc/mono/2.0/Browsers/Compat.browser": {
+        "size": 1605,
+        "sha256": "8a1082057ac5681dcd4e9c227ed7fb8eb42ac1618963b5de3b65739dd77e2741"
+    },
+    "MonoBleedingEdge/etc/mono/4.0/DefaultWsdlHelpGenerator.aspx": {
+        "size": 60575,
+        "sha256": "751861040b69ea63a3827507b7c8da9c7f549dc181c1c8af4b7ca78cc97d710a"
+    },
+    "MonoBleedingEdge/etc/mono/4.0/machine.config": {
+        "size": 33598,
+        "sha256": "e60aec2c5115d65b3acb3c55ea21576dbd770f579166c017125571e46ae560ed"
+    },
+    "MonoBleedingEdge/etc/mono/4.0/settings.map": {
+        "size": 2622,
+        "sha256": "ce1db1ad8a9512073164e3eccdc193f7eda036e1a9733caec4635de21b2865c8"
+    },
+    "MonoBleedingEdge/etc/mono/4.0/web.config": {
+        "size": 18802,
+        "sha256": "e38bb8cc68fe5b4edecdfd288d094b9e8ced7629039b2a347682aba0d8bd7492"
+    },
+    "MonoBleedingEdge/etc/mono/4.0/Browsers/Compat.browser": {
+        "size": 1605,
+        "sha256": "8a1082057ac5681dcd4e9c227ed7fb8eb42ac1618963b5de3b65739dd77e2741"
+    },
+    "MonoBleedingEdge/etc/mono/4.5/DefaultWsdlHelpGenerator.aspx": {
+        "size": 60575,
+        "sha256": "751861040b69ea63a3827507b7c8da9c7f549dc181c1c8af4b7ca78cc97d710a"
+    },
+    "MonoBleedingEdge/etc/mono/4.5/machine.config": {
+        "size": 34056,
+        "sha256": "ee950004b576fb28dc85f4b0435ed04bf96612de2e8b53be84d07afe85a0de6c"
+    },
+    "MonoBleedingEdge/etc/mono/4.5/settings.map": {
+        "size": 2622,
+        "sha256": "ce1db1ad8a9512073164e3eccdc193f7eda036e1a9733caec4635de21b2865c8"
+    },
+    "MonoBleedingEdge/etc/mono/4.5/web.config": {
+        "size": 18811,
+        "sha256": "c4cbddd4fd9347b58cc5a72b36dc4ba1ad2bb699e65869d05cd3fb9865f0d824"
+    },
+    "MonoBleedingEdge/etc/mono/4.5/Browsers/Compat.browser": {
+        "size": 1605,
+        "sha256": "8a1082057ac5681dcd4e9c227ed7fb8eb42ac1618963b5de3b65739dd77e2741"
+    },
+    "MonoBleedingEdge/etc/mono/mconfig/config.xml": {
+        "size": 25817,
+        "sha256": "0c56e34c69124510fa8c19e7b4c2ca6c1c4ff460ae19f798dd0ca035809e396d"
+    },
+    "VASILISA_STANDALONE_Data/app.info": {
+        "size": 34,
+        "sha256": "baab8b65179d92a14cbd3a570d7cc1408ec6db23f11fb95f2ce2ae334b018dfd"
+    },
+    "VASILISA_STANDALONE_Data/boot.config": {
+        "size": 164,
+        "sha256": "a5f968ee5c1bc92b3038f498fe7095fd17fb5aa08e302f27764f825691cd3af7"
+    },
+    "VASILISA_STANDALONE_Data/globalgamemanagers": {
+        "size": 643916,
+        "sha256": "627818581b040200acbfecc5a5e72213b7fcfb197af32528705358e5db68726e"
+    },
+    "VASILISA_STANDALONE_Data/globalgamemanagers.assets": {
+        "size": 828828,
+        "sha256": "226206abd0b97364a5316e169e2347ab5af3b2a58e111a5a287aedfa4a3204ba"
+    },
+    "VASILISA_STANDALONE_Data/globalgamemanagers.assets.resS": {
+        "size": 6158560,
+        "sha256": "de648fe0c01bea4e6738a56b43fab2b13a02d089b26e2e65a95e27d2973a6e44"
+    },
+    "VASILISA_STANDALONE_Data/level0": {
+        "size": 213068,
+        "sha256": "b1f23afaf2f200ed2c2758b3bcd6084dc464b92e105e658494029b0bdb33daef"
+    },
+    "VASILISA_STANDALONE_Data/level1": {
+        "size": 240096,
+        "sha256": "2be8bab9fce1505344390ec6fef169cef2f6b75582097fcde3094fc8715339c9"
+    },
+    "VASILISA_STANDALONE_Data/level10": {
+        "size": 285740,
+        "sha256": "93842c94a8ba635a42203dee1166e7bd7d0dcf0c202e6a33af01cb876ee601fe"
+    },
+    "VASILISA_STANDALONE_Data/level11": {
+        "size": 294540,
+        "sha256": "f60bf0844fb5a6f5115a046a99a98cfd8499ad14379866c77a0d995b6e99b98f"
+    },
+    "VASILISA_STANDALONE_Data/level12": {
+        "size": 240160,
+        "sha256": "5d66a712250733046b07d101f0ecd348d45b0e4523c82fddf1182b6d2ad5abf1"
+    },
+    "VASILISA_STANDALONE_Data/level13": {
+        "size": 424568,
+        "sha256": "e9253af667c21c5f9d383f7a79730fcbb49b0902e854583b2dc511e09de540b2"
+    },
+    "VASILISA_STANDALONE_Data/level14": {
+        "size": 409520,
+        "sha256": "69528e33d19618c163b0220a641920c7e06344cf01ca47b7d371f9e89d127149"
+    },
+    "VASILISA_STANDALONE_Data/level15": {
+        "size": 11762912,
+        "sha256": "e026f45456664eb58560a8b7ca52dba3465b2b3ed022272cff7bd2d036274fdb"
+    },
+    "VASILISA_STANDALONE_Data/level15.resS": {
+        "size": 131232,
+        "sha256": "2f48104f7aac076d0e630e99e045e5b1893a4c4f51eef04d701d186842bd6215"
+    },
+    "VASILISA_STANDALONE_Data/level16": {
+        "size": 1676052,
+        "sha256": "f26a9ccc70da6fc38ef65f2592ff3e5ed2089df53297183d294d4de4171c8273"
+    },
+    "VASILISA_STANDALONE_Data/level17": {
+        "size": 320316,
+        "sha256": "48e448bb53f5342693506e7f33e0196e689ad7dbe02e8a687ecfc3c9b57fc788"
+    },
+    "VASILISA_STANDALONE_Data/level17.resS": {
+        "size": 3404176,
+        "sha256": "34d667d469ce7ad42859551b8099c4b9073f8b6924b4acf4d08cb809ec790b06"
+    },
+    "VASILISA_STANDALONE_Data/level2": {
+        "size": 424504,
+        "sha256": "51a51460ecee69a551cea0720cedfe8aa4db5bc24c02e95d8b6ba100b48a6d59"
+    },
+    "VASILISA_STANDALONE_Data/level3": {
+        "size": 409456,
+        "sha256": "22be7113e48affe0e9445701f9b1bb3c3175372c833fc3f57bfd78bcdb2dffbb"
+    },
+    "VASILISA_STANDALONE_Data/level4": {
+        "size": 1675988,
+        "sha256": "4c06da2287482a54e644ced189d24bb03fbc790936f53798d9db08926762fc6d"
+    },
+    "VASILISA_STANDALONE_Data/level5": {
+        "size": 197460,
+        "sha256": "e69a318339e525f73590c32f46fd5af2981617b66a4a202ffabdbb074b81bc70"
+    },
+    "VASILISA_STANDALONE_Data/level6": {
+        "size": 22264,
+        "sha256": "1387295742a0e737cabbb1fb7960ab35d28fd9ad8ac0352481b1f3a7009279ce"
+    },
+    "VASILISA_STANDALONE_Data/level7": {
+        "size": 294476,
+        "sha256": "6be334a889457f38ffe17293f921052b089f05d7e9e08a7da28957563d52ac35"
+    },
+    "VASILISA_STANDALONE_Data/level8": {
+        "size": 12264608,
+        "sha256": "1bc94f89f227a0a65f3273a203395ee4dbb1acdbd7736b0f2741a2bf591081fe"
+    },
+    "VASILISA_STANDALONE_Data/level8.resS": {
+        "size": 1933984,
+        "sha256": "08d0564d431be63f06f730d143de9baac2845ebe4aed13fcfa7ffc18af841d13"
+    },
+    "VASILISA_STANDALONE_Data/level9": {
+        "size": 11763272,
+        "sha256": "309484a4de8bba51bd050381d8aed23593cae4868ae7a5ca68209ffee9a4ed16"
+    },
+    "VASILISA_STANDALONE_Data/level9.resS": {
+        "size": 131232,
+        "sha256": "2f48104f7aac076d0e630e99e045e5b1893a4c4f51eef04d701d186842bd6215"
+    },
+    "VASILISA_STANDALONE_Data/resources.assets": {
+        "size": 11101528,
+        "sha256": "2b4a2f9225ac1739082030578bcdffd696592a55237fa098cb1ecb4ccd4905d2"
+    },
+    "VASILISA_STANDALONE_Data/resources.assets.resS": {
+        "size": 126414496,
+        "sha256": "9b3690c1aba1523eb67629b04716147b5510e0ba1a96a616abb6f036960223c7"
+    },
+    "VASILISA_STANDALONE_Data/resources.resource": {
+        "size": 1176800,
+        "sha256": "cbe704a967a8ace3414242ae6791444fa26441ae26eb463799c9002348010f77"
+    },
+    "VASILISA_STANDALONE_Data/RuntimeInitializeOnLoads.json": {
+        "size": 742,
+        "sha256": "e5c8e954cb7a33bf422177891b66aa0ca254b70ed4bab632e1c17653d73787d3"
+    },
+    "VASILISA_STANDALONE_Data/ScriptingAssemblies.json": {
+        "size": 3753,
+        "sha256": "1bdd18018ecc13f4c2005ece00c52e4f7bb9c9164956db34cdda3c20aad2e9b7"
+    },
+    "VASILISA_STANDALONE_Data/sharedassets0.assets": {
+        "size": 10063496,
+        "sha256": "f0abe12f858006824cdfc9821877617b150975fe51acfe2bd36b5e059b474fb1"
+    },
+    "VASILISA_STANDALONE_Data/sharedassets0.assets.resS": {
+        "size": 339672416,
+        "sha256": "cfd2113b76905eea89e1fde2816bd7b717a0395c398f2806413cc4c2fae86f2a"
+    },
+    "VASILISA_STANDALONE_Data/sharedassets0.resource": {
+        "size": 6778496,
+        "sha256": "634ff954ca132850a46eebf9f06d2668fac72ee93173785f4bbf400f98205a06"
+    },
+    "VASILISA_STANDALONE_Data/sharedassets1.assets": {
+        "size": 545596,
+        "sha256": "ad34defec95442e874e261054889bd923c28dd13877c5f9f65fa2b7ec650d9b4"
+    },
+    "VASILISA_STANDALONE_Data/sharedassets1.assets.resS": {
+        "size": 35040304,
+        "sha256": "3983f50dba13b4fcca777e900f162c1084cedb87f2708272bbc4c09026768fbc"
+    },
+    "VASILISA_STANDALONE_Data/sharedassets1.resource": {
+        "size": 7704864,
+        "sha256": "877b66c66535449f11b2966eb2d86f0af9c2431b33d2f048315bbd9cd6a331e6"
+    },
+    "VASILISA_STANDALONE_Data/sharedassets10.assets": {
+        "size": 759328,
+        "sha256": "5bcfc3358221233693095d1bf5a1750f211d915e17450be4fa48500de39fee61"
+    },
+    "VASILISA_STANDALONE_Data/sharedassets10.assets.resS": {
+        "size": 33013056,
+        "sha256": "7ab04049cedd0180700d1056990d39456d5e6451ef364afeb485c25698a5d310"
+    },
+    "VASILISA_STANDALONE_Data/sharedassets10.resource": {
+        "size": 16480800,
+        "sha256": "92f18f73d8a87f56e2dfc0ca522293ecf7d6261db6cc129f3cc7b3cd272e1dc1"
+    },
+    "VASILISA_STANDALONE_Data/sharedassets11.assets": {
+        "size": 2429,
+        "sha256": "34e5a0e27aa4e85c8a8b152178e6386253cb2085f1b298c2c3d3a386e45177d9"
+    },
+    "VASILISA_STANDALONE_Data/sharedassets12.assets": {
+        "size": 3873,
+        "sha256": "b1c1d9fd3ca5d1cfe042bd5bda923e89822b5165d71e033968dbc512cfad87ac"
+    },
+    "VASILISA_STANDALONE_Data/sharedassets13.assets": {
+        "size": 6737,
+        "sha256": "4f6241c1dc59f9c06e3a4ca211b42a8691f205674ba16310c29014c254a08e92"
+    },
+    "VASILISA_STANDALONE_Data/sharedassets14.assets": {
+        "size": 5957,
+        "sha256": "fec8f1989334ba09da8c0459d070359b2e111c4d66feaa97b296f950b2e036e9"
+    },
+    "VASILISA_STANDALONE_Data/sharedassets15.assets": {
+        "size": 23389,
+        "sha256": "f77730da2b4a6b098bc9bbf0a3b130ad67e7db1504847c7b6451a57c8df2125b"
+    },
+    "VASILISA_STANDALONE_Data/sharedassets16.assets": {
+        "size": 73073,
+        "sha256": "984d35acf6c7a97f8ed82807e85c0139b2dbe63ee7bfc23aa702a7015ccc3a00"
+    },
+    "VASILISA_STANDALONE_Data/sharedassets17.assets": {
+        "size": 520936,
+        "sha256": "befcc409b34400b72b5632504da4489486adcb4678245b619cedc0c3a6048093"
+    },
+    "VASILISA_STANDALONE_Data/sharedassets17.assets.resS": {
+        "size": 20210448,
+        "sha256": "cdfcf6de7f76c5d636c8d4db6e7e2248cc7f6e79571462d4f6092f6a457c8a01"
+    },
+    "VASILISA_STANDALONE_Data/sharedassets17.resource": {
+        "size": 12207488,
+        "sha256": "d977c5c9970b57a4311dc97340104dd68547ffd01e0e3bea7cebf79563a81609"
+    },
+    "VASILISA_STANDALONE_Data/sharedassets2.assets": {
+        "size": 771336,
+        "sha256": "17574584edbec48ca8d8b2d1965badd2e657d1b1ff4c4c61ce0e1781df66e827"
+    },
+    "VASILISA_STANDALONE_Data/sharedassets2.assets.resS": {
+        "size": 78128976,
+        "sha256": "0c485574833e40d734cbbf2bbdddfe66c11d81024569a58d8a164c470b8123c1"
+    },
+    "VASILISA_STANDALONE_Data/sharedassets2.resource": {
+        "size": 76468907,
+        "sha256": "a6ae34814dbab4dac524efb810a63d3d0db585a898bb9a6ae3d950806c4d9d91"
+    },
+    "VASILISA_STANDALONE_Data/sharedassets3.assets": {
+        "size": 1354800,
+        "sha256": "3c55d3d046956e15b802fadda445b4d5a46622b3b43b3b89af38c7f1916a6bbd"
+    },
+    "VASILISA_STANDALONE_Data/sharedassets3.assets.resS": {
+        "size": 82246864,
+        "sha256": "22cb1b62248d61042d96a47b51e508d24b256d49705a389d1d70abd91cd51c4b"
+    },
+    "VASILISA_STANDALONE_Data/sharedassets3.resource": {
+        "size": 1441120,
+        "sha256": "40c14edc4458f9e0fe3836a84686e2b76d88888943c35c23d4de3560086860ff"
+    },
+    "VASILISA_STANDALONE_Data/sharedassets4.assets": {
+        "size": 7131744,
+        "sha256": "f4928b7c2ce815b240caf77008f0c4e28395f7c0ee3948e0613e9ee60aed607e"
+    },
+    "VASILISA_STANDALONE_Data/sharedassets4.assets.resS": {
+        "size": 118973904,
+        "sha256": "61aea75251f43ccd2a8bb81e04746fdca9ffe922aaa456201685c8bb49ef7e88"
+    },
+    "VASILISA_STANDALONE_Data/sharedassets4.resource": {
+        "size": 6478688,
+        "sha256": "2d6109d820a77d3768e994f971ff996893f1f418e64da2000c1ca2d962e3611b"
+    },
+    "VASILISA_STANDALONE_Data/sharedassets5.assets": {
+        "size": 1834116,
+        "sha256": "c0be99505ed5a571ae4d40bb222323713a2dfb8188f60856a68fd009b881aa7e"
+    },
+    "VASILISA_STANDALONE_Data/sharedassets5.assets.resS": {
+        "size": 2710368,
+        "sha256": "473527fa06e27ad447b6b352a8c408bd369b6aeb60987b517db72f0e661c3960"
+    },
+    "VASILISA_STANDALONE_Data/sharedassets5.resource": {
+        "size": 4298848,
+        "sha256": "e9d709750c60253c4156dc191c7154b7e857986c72b35767d2e4fc7cde55f229"
+    },
+    "VASILISA_STANDALONE_Data/sharedassets6.assets": {
+        "size": 57716,
+        "sha256": "9dee66b449be6ed952804d8ebafcbeeaa389429e2e584647d3528f6a3fa6b636"
+    },
+    "VASILISA_STANDALONE_Data/sharedassets6.assets.resS": {
+        "size": 1016928,
+        "sha256": "83fa19e97522c8eea6a60558898fc83e7bc8536c983870aa2471f1afe67aaed2"
+    },
+    "VASILISA_STANDALONE_Data/sharedassets7.assets": {
+        "size": 9159768,
+        "sha256": "edb2f68caa3d48a99e7312830ad67fb5f18a6b41838bca0744547379b685d00d"
+    },
+    "VASILISA_STANDALONE_Data/sharedassets7.assets.resS": {
+        "size": 39323776,
+        "sha256": "0746fd118bf186426fb7fac53407c8ccd5f553051c600bbda7c8070ce265bf74"
+    },
+    "VASILISA_STANDALONE_Data/sharedassets7.resource": {
+        "size": 8913088,
+        "sha256": "56a7a2098f57835e3e74fcce380874080d85796c3cb09dc9296bd0f3f695cdda"
+    },
+    "VASILISA_STANDALONE_Data/sharedassets8.assets": {
+        "size": 5733640,
+        "sha256": "e97fe7c131b602668fa6bafafcbdb2822c0902cc4fa6eecff03a6f13ff96dfd0"
+    },
+    "VASILISA_STANDALONE_Data/sharedassets8.assets.resS": {
+        "size": 33088992,
+        "sha256": "40bdaa9be898fcea2c65554cbca1d824d022de218501a625384c76b113ea45cb"
+    },
+    "VASILISA_STANDALONE_Data/sharedassets8.resource": {
+        "size": 26501728,
+        "sha256": "ba76492972c6927be402b29a10e7f00ca88514a50423602bfd49eac59a885ce2"
+    },
+    "VASILISA_STANDALONE_Data/sharedassets9.assets": {
+        "size": 4882272,
+        "sha256": "47377ca19d72771cf3cc20e07d83c6cc4b54bc84f4e3acc79c701ba9638387cf"
+    },
+    "VASILISA_STANDALONE_Data/sharedassets9.assets.resS": {
+        "size": 5393392,
+        "sha256": "eca1ecbf7783b1228949c0f38af3e2f35c74447e542d7ba5daa2efe053673fba"
+    },
+    "VASILISA_STANDALONE_Data/sharedassets9.resource": {
+        "size": 25054240,
+        "sha256": "41ee42031afc11b313e7ff15e9d9884a4bf789f1b5c358a434dc9da5b7b08a46"
+    },
+    "VASILISA_STANDALONE_Data/Managed/Assembly-CSharp.dll": {
+        "size": 111616,
+        "sha256": "24d3f5532336bdc96cd9da7c19518f332ef0e2928bf2b09baae1a8cf65e181e6"
+    },
+    "VASILISA_STANDALONE_Data/Managed/Mono.Security.dll": {
+        "size": 241152,
+        "sha256": "576f911be2e0db795ea78f78828f3faf4b20900baf1ce8e33ca8fe599370fc1d"
+    },
+    "VASILISA_STANDALONE_Data/Managed/mscorlib.dll": {
+        "size": 4631552,
+        "sha256": "98c9b62133db5dd33b22bc6aab6f28e4f04f5b5be6559b28ba5c2738241434d0"
+    },
+    "VASILISA_STANDALONE_Data/Managed/netstandard.dll": {
+        "size": 90112,
+        "sha256": "6ae62e082dc494a2433984177f60ca4db5fae69b1f360a8b33754172b310b8c5"
+    },
+    "VASILISA_STANDALONE_Data/Managed/Photon3Unity3D.dll": {
+        "size": 239616,
+        "sha256": "5c8328d68d3263e9811ce013e267debc0a04a0864f7fe95b2298f48dbc998149"
+    },
+    "VASILISA_STANDALONE_Data/Managed/PhotonChat.dll": {
+        "size": 35328,
+        "sha256": "d005be39cb84b4e4cb30480f22d5bc2824da3c40a2f605072a44a59f2f67c00c"
+    },
+    "VASILISA_STANDALONE_Data/Managed/PhotonRealtime.dll": {
+        "size": 113152,
+        "sha256": "3bef4806598901ef12c9a60780a24df46ae9c619c8a971ffa31089a5fd4d3cae"
+    },
+    "VASILISA_STANDALONE_Data/Managed/PhotonUnityNetworking.Demos.dll": {
+        "size": 135168,
+        "sha256": "92e9a2893e9e83497fdfc7294cf5506ddf9ae5eeff38ee615d8d809b113243f6"
+    },
+    "VASILISA_STANDALONE_Data/Managed/PhotonUnityNetworking.dll": {
+        "size": 113152,
+        "sha256": "fd74277d4b8e889fb2c4069f28196e931d8d4f30e1f8753a5c404e79bebfcde4"
+    },
+    "VASILISA_STANDALONE_Data/Managed/PhotonUnityNetworking.Utilities.dll": {
+        "size": 61952,
+        "sha256": "ffb06b47aa4cb1668e697c32b0048a59d8c20e49d9764fbc8691337ed8a7572f"
+    },
+    "VASILISA_STANDALONE_Data/Managed/System.ComponentModel.Composition.dll": {
+        "size": 257024,
+        "sha256": "2535fd6fac676852936cb435d917b2d69cc6fcdd391f7b3009898153ba04919f"
+    },
+    "VASILISA_STANDALONE_Data/Managed/System.Configuration.dll": {
+        "size": 124928,
+        "sha256": "ec883b49c12ab0e5110337e817a72cf781878d7faf904aa8abb1ab1c4b99bd78"
+    },
+    "VASILISA_STANDALONE_Data/Managed/System.Core.dll": {
+        "size": 1113088,
+        "sha256": "f1b33eb1ae8522edcf9ba4c2b85f532d4bab68bfa2a51527264bb61619bed4ea"
+    },
+    "VASILISA_STANDALONE_Data/Managed/System.Data.DataSetExtensions.dll": {
+        "size": 29696,
+        "sha256": "1c88d17e686caf77551a18d3672a1589143e6b8ae83bfcf7c306478cdb64ab90"
+    },
+    "VASILISA_STANDALONE_Data/Managed/System.Data.dll": {
+        "size": 2125312,
+        "sha256": "534ac87e6a7c1e3ce02ff2d88f4ffa45e7b5fc44e6236922c2f46f8174a29e56"
+    },
+    "VASILISA_STANDALONE_Data/Managed/System.dll": {
+        "size": 2639872,
+        "sha256": "ace2dd6a7d534b581bf4a9d316e743d64508ca2135db73dbff0ddb9365fc454e"
+    },
+    "VASILISA_STANDALONE_Data/Managed/System.Drawing.dll": {
+        "size": 489984,
+        "sha256": "435cc673a1aba5af488d8af379d96f7e351a4b5ed2a1772892287a8268567deb"
+    },
+    "VASILISA_STANDALONE_Data/Managed/System.EnterpriseServices.dll": {
+        "size": 44544,
+        "sha256": "03f240d259b9cf27dbc5c9e8f42b8746a50cc5c52395d8e2de5730321f9de3b8"
+    },
+    "VASILISA_STANDALONE_Data/Managed/System.IO.Compression.dll": {
+        "size": 114688,
+        "sha256": "15e84f38fb5e6bb926fe92a79374a083b8dfbabfa11f8cd1d409f21b98447cfd"
+    },
+    "VASILISA_STANDALONE_Data/Managed/System.IO.Compression.FileSystem.dll": {
+        "size": 18432,
+        "sha256": "02f749fbe31e54cd8b86a35738e1dddae00ccc2e9fdb8990b93f1a494e6e753a"
+    },
+    "VASILISA_STANDALONE_Data/Managed/System.Net.Http.dll": {
+        "size": 122880,
+        "sha256": "85f6d618b5df944d2271e2d028b94a93cd371c6134507997441475b1700623cf"
+    },
+    "VASILISA_STANDALONE_Data/Managed/System.Numerics.dll": {
+        "size": 119296,
+        "sha256": "55eda0fb467f9356d8f63933fb4b237732f1b215cb8eb0380398f05d3e8a3461"
+    },
+    "VASILISA_STANDALONE_Data/Managed/System.Runtime.dll": {
+        "size": 12288,
+        "sha256": "e0a7334b7ba419aaab6bd3bb6992d693e689341a9178172c9bf99c2aa6a085bd"
+    },
+    "VASILISA_STANDALONE_Data/Managed/System.Runtime.Serialization.dll": {
+        "size": 934400,
+        "sha256": "c1058a78e3828052b92d535d8fb27f9f3c9eb9cbfcdee1904898611b44d7cdb7"
+    },
+    "VASILISA_STANDALONE_Data/Managed/System.Security.dll": {
+        "size": 320000,
+        "sha256": "f7f53eb1401f2bd70ea1dcab1c6c30ae7a4a142e26781c4a78bb885d2f6816a3"
+    },
+    "VASILISA_STANDALONE_Data/Managed/System.ServiceModel.Internals.dll": {
+        "size": 215040,
+        "sha256": "5f926225818163439d823f9ef0f6e798e16604d8b75b66f22a133b40615f1b05"
+    },
+    "VASILISA_STANDALONE_Data/Managed/System.Transactions.dll": {
+        "size": 35328,
+        "sha256": "8983073e9627b1086102a9871a23e2ba53a0bb9fcc76826cab9f5dec9107e21a"
+    },
+    "VASILISA_STANDALONE_Data/Managed/System.Xml.dll": {
+        "size": 3160064,
+        "sha256": "7a3587565cabf8294cfc372991545f3ae5790d54264e40069f5e0e460b66bc55"
+    },
+    "VASILISA_STANDALONE_Data/Managed/System.Xml.Linq.dll": {
+        "size": 136704,
+        "sha256": "48b11f5d3a51034f9b9d330082f9099a0e68956ee2153d151cdf146bf9e76c78"
+    },
+    "VASILISA_STANDALONE_Data/Managed/Unity.AI.Navigation.dll": {
+        "size": 20480,
+        "sha256": "a5d7dd484d93e69d5c9be8bef5c55bc2e121906d4b2349f429715d50fe41063e"
+    },
+    "VASILISA_STANDALONE_Data/Managed/Unity.Burst.dll": {
+        "size": 317440,
+        "sha256": "f40829b8b9a36bd80f4551c2ea25bbe8ba2d53b94d40c566a31f919246a38657"
+    },
+    "VASILISA_STANDALONE_Data/Managed/Unity.Burst.Unsafe.dll": {
+        "size": 5632,
+        "sha256": "9d9c1ff52411decbee5d9f0d1cd61ebeaa222077aa77a52101ea3debafae98e2"
+    },
+    "VASILISA_STANDALONE_Data/Managed/Unity.Mathematics.dll": {
+        "size": 741376,
+        "sha256": "622b013600f6d7b41a6e4bd43a7900a95a8a226a53fccc543fe1e78c2ee7085d"
+    },
+    "VASILISA_STANDALONE_Data/Managed/Unity.ProBuilder.Csg.dll": {
+        "size": 18944,
+        "sha256": "45530049abd08c00e5e8ab58d954f2d9678956148c0678d248c32d5d1cb96cac"
+    },
+    "VASILISA_STANDALONE_Data/Managed/Unity.ProBuilder.dll": {
+        "size": 402944,
+        "sha256": "72cfee0f62a18f109840b78e6d926094b606e9bd26b13d0a4c5b210499f88b34"
+    },
+    "VASILISA_STANDALONE_Data/Managed/Unity.ProBuilder.KdTree.dll": {
+        "size": 20992,
+        "sha256": "fbb1b58c44b551b15ab396940639bce175151fa9d8eccce1d7c704d467de862c"
+    },
+    "VASILISA_STANDALONE_Data/Managed/Unity.ProBuilder.Poly2Tri.dll": {
+        "size": 39936,
+        "sha256": "3d97f35bff27dfe30da713b0482e26308c8e1c898bf43360769eb177a9f4d29b"
+    },
+    "VASILISA_STANDALONE_Data/Managed/Unity.ProBuilder.Stl.dll": {
+        "size": 13824,
+        "sha256": "b4200fad452f5ac1ab3ad0c3f668b11fec224cd3f31d1bf13b8ad3eb7216e27d"
+    },
+    "VASILISA_STANDALONE_Data/Managed/Unity.Recorder.Base.dll": {
+        "size": 5632,
+        "sha256": "29e663b7e7c0aa7e30f50ec7dbe4f26d39fbd15c812aa19599f8b3ecff052693"
+    },
+    "VASILISA_STANDALONE_Data/Managed/Unity.Recorder.dll": {
+        "size": 6656,
+        "sha256": "f0d21a643507797ec91f784f2d968e305fa7dee559b1e238255411dff622fc8c"
+    },
+    "VASILISA_STANDALONE_Data/Managed/Unity.RenderPipeline.Universal.ShaderLibrary.dll": {
+        "size": 8192,
+        "sha256": "a0599eb501be18592a271a952df235b8e491a01c3a19a35021b5fb1438220739"
+    },
+    "VASILISA_STANDALONE_Data/Managed/Unity.RenderPipelines.Core.Runtime.dll": {
+        "size": 528896,
+        "sha256": "26de1b96a09ea6d67ce161b00ba13361b674fbf6de4548c4930dbcf5e937454e"
+    },
+    "VASILISA_STANDALONE_Data/Managed/Unity.RenderPipelines.Core.ShaderLibrary.dll": {
+        "size": 4608,
+        "sha256": "59724117b8b39bed1a69f28ff389763f42166cd8aae36037b48a2a269fba4238"
+    },
+    "VASILISA_STANDALONE_Data/Managed/Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary.dll": {
+        "size": 4608,
+        "sha256": "2563879329a6c8fe91c11a00e38e3f4da442aa169d1d1ffd2bbbc1cacabfdaae"
+    },
+    "VASILISA_STANDALONE_Data/Managed/Unity.RenderPipelines.Universal.2D.Internal.dll": {
+        "size": 5120,
+        "sha256": "29955c377279589ccd5aace2e1a055d864e84cfa93a5bb71b20e264536292079"
+    },
+    "VASILISA_STANDALONE_Data/Managed/Unity.RenderPipelines.Universal.Config.Runtime.dll": {
+        "size": 5632,
+        "sha256": "c56fef09cda57807262f98b5029063302206f9702b407435792a7181a5e994eb"
+    },
+    "VASILISA_STANDALONE_Data/Managed/Unity.RenderPipelines.Universal.Runtime.dll": {
+        "size": 787968,
+        "sha256": "1e859d3ae9e2b72c2351a35de8fedf5ea00b36862dc7f3098407fdeb39585d32"
+    },
+    "VASILISA_STANDALONE_Data/Managed/Unity.RenderPipelines.Universal.Shaders.dll": {
+        "size": 4608,
+        "sha256": "51bb2f747af6bef27f0b1e982e6320864c68f7ad871978f97fdb841f01d47a63"
+    },
+    "VASILISA_STANDALONE_Data/Managed/Unity.TextMeshPro.dll": {
+        "size": 380416,
+        "sha256": "b34bfb3233ed3297c0f2a2214be5209902685b3120e74e7dccbf1274e9d7f577"
+    },
+    "VASILISA_STANDALONE_Data/Managed/Unity.Timeline.dll": {
+        "size": 127488,
+        "sha256": "c57466560d926457abe8009a975ff0d96ab4762a1e1425369d9e02b46b70effd"
+    },
+    "VASILISA_STANDALONE_Data/Managed/Unity.VisualScripting.Antlr3.Runtime.dll": {
+        "size": 86016,
+        "sha256": "ed7ce205f66eafe39bbb5d084d42e7fe11cb4b386ff208e5d5110891be0b7b37"
+    },
+    "VASILISA_STANDALONE_Data/Managed/Unity.VisualScripting.Core.dll": {
+        "size": 625152,
+        "sha256": "24514dcd6ab279c885f25b8131ff2bed3f9e9814af334273e116070897e0e5cd"
+    },
+    "VASILISA_STANDALONE_Data/Managed/Unity.VisualScripting.Flow.dll": {
+        "size": 401408,
+        "sha256": "8440e1037a781217e9a1eb82ef39afe8716bf6574ad65e6eeb12b5585348e263"
+    },
+    "VASILISA_STANDALONE_Data/Managed/Unity.VisualScripting.State.dll": {
+        "size": 32256,
+        "sha256": "57da32c0e23bb3bded83d4e1d0a735c94982a4eee719e4a8b5c07279952cb6a9"
+    },
+    "VASILISA_STANDALONE_Data/Managed/UnityEngine.AccessibilityModule.dll": {
+        "size": 23920,
+        "sha256": "bd8d4fe9093b2cd3049adc649824c8aa7de68ab9e4ee8ef7f96515d88de227d3"
+    },
+    "VASILISA_STANDALONE_Data/Managed/UnityEngine.AIModule.dll": {
+        "size": 58736,
+        "sha256": "a50692e30b76758b8ce25d2c7e48008816952e49c31e4c1bd6fb1acfc37c150f"
+    },
+    "VASILISA_STANDALONE_Data/Managed/UnityEngine.AndroidJNIModule.dll": {
+        "size": 95088,
+        "sha256": "f0d1febdd5dfc36a44adc3c1196e31ebae2ee55b0914de0a410d947e1aecc02e"
+    },
+    "VASILISA_STANDALONE_Data/Managed/UnityEngine.AnimationModule.dll": {
+        "size": 164208,
+        "sha256": "e81c4f3516394a2bba6252ce287773d2d749d9cb2ca0efa76b03a943f9aa37fa"
+    },
+    "VASILISA_STANDALONE_Data/Managed/UnityEngine.ARModule.dll": {
+        "size": 21360,
+        "sha256": "68fa093540880b03d6cb7146468a3ee845e8111a1ab0238dbec7b4d8186c6ad9"
+    },
+    "VASILISA_STANDALONE_Data/Managed/UnityEngine.AssetBundleModule.dll": {
+        "size": 33136,
+        "sha256": "49b22042b878cfc9a245c5b7264b7ad335dd61eac9107dad26cb2df067495544"
+    },
+    "VASILISA_STANDALONE_Data/Managed/UnityEngine.AudioModule.dll": {
+        "size": 71536,
+        "sha256": "a54056fe1ab0b1d470face161dddf536addc9a20a7657bfcb5954a51c2adc31f"
+    },
+    "VASILISA_STANDALONE_Data/Managed/UnityEngine.ClothModule.dll": {
+        "size": 26480,
+        "sha256": "57239f4066c11211f242e5861162e1e456526aa08cd3135caacb516aa813e1c9"
+    },
+    "VASILISA_STANDALONE_Data/Managed/UnityEngine.ClusterInputModule.dll": {
+        "size": 21872,
+        "sha256": "7c002400aa82c7a910d3afb31255686fd72e70cdf8aff74d1309de2bc6ac2f99"
+    },
+    "VASILISA_STANDALONE_Data/Managed/UnityEngine.ClusterRendererModule.dll": {
+        "size": 22384,
+        "sha256": "736cb6acae84e5f3938aa5e0ba65f26fc05f944ee882941be91a5653b52c8abe"
+    },
+    "VASILISA_STANDALONE_Data/Managed/UnityEngine.ContentLoadModule.dll": {
+        "size": 27504,
+        "sha256": "0600e6132049a4188ae7a5e2c0215c051e4f191481bb3c133e55b7e7c0865aa0"
+    },
+    "VASILISA_STANDALONE_Data/Managed/UnityEngine.CoreModule.dll": {
+        "size": 1393520,
+        "sha256": "06ad93af38fe2688d8af983060e3d9bf91ba2db4e6d88fe6d2b847d184b3e75a"
+    },
+    "VASILISA_STANDALONE_Data/Managed/UnityEngine.CrashReportingModule.dll": {
+        "size": 21360,
+        "sha256": "246776366bbb8146201360f43675268cb98ca282f74725543b1e11a9e1c90a78"
+    },
+    "VASILISA_STANDALONE_Data/Managed/UnityEngine.DirectorModule.dll": {
+        "size": 24944,
+        "sha256": "8bc22ce6cde53126687b4c70aa02de32180202d3e88c5ff9106d694d022b8397"
+    },
+    "VASILISA_STANDALONE_Data/Managed/UnityEngine.dll": {
+        "size": 126832,
+        "sha256": "e8f46d3a0b8124806babd89259223d56537cfd54a841f2c922b401e052267de3"
+    },
+    "VASILISA_STANDALONE_Data/Managed/UnityEngine.DSPGraphModule.dll": {
+        "size": 29552,
+        "sha256": "770ccc7d6b35e43aa6597b116f7f3770e9ae7604ad0d66df68ae8e0927a2d219"
+    },
+    "VASILISA_STANDALONE_Data/Managed/UnityEngine.GameCenterModule.dll": {
+        "size": 40304,
+        "sha256": "51005f4ac50c8083e3c27b514a79d78b2fa3d4ab4b21c3c39f210792758abd87"
+    },
+    "VASILISA_STANDALONE_Data/Managed/UnityEngine.GIModule.dll": {
+        "size": 20336,
+        "sha256": "71a975ab5fccfe9b196479b818b8f58f79c84564003042279f80caf2a7ef32c7"
+    },
+    "VASILISA_STANDALONE_Data/Managed/UnityEngine.GridModule.dll": {
+        "size": 25456,
+        "sha256": "cb5e264c9a23c01449be31e5e68ebfe08746dfef193bd090a7e09a14d5bf6ae0"
+    },
+    "VASILISA_STANDALONE_Data/Managed/UnityEngine.HotReloadModule.dll": {
+        "size": 20336,
+        "sha256": "aa10407b4e61d53ebed787f7b500c47b95d5c18f6471e36befd6e4c6111c9074"
+    },
+    "VASILISA_STANDALONE_Data/Managed/UnityEngine.ImageConversionModule.dll": {
+        "size": 24432,
+        "sha256": "53d78ba90fcaf49013c838a53821d3f7c019b7a65fedb2117e843bdc0028ca0e"
+    },
+    "VASILISA_STANDALONE_Data/Managed/UnityEngine.IMGUIModule.dll": {
+        "size": 191344,
+        "sha256": "072d95ed4b8d17a9e59b44ff34c15ee845aeea1951337240b97859085d2e3b65"
+    },
+    "VASILISA_STANDALONE_Data/Managed/UnityEngine.InputLegacyModule.dll": {
+        "size": 39280,
+        "sha256": "a7ef0f10fc1929e5c481371553633c9f54ad8cac1c21f1099b6d56979391e590"
+    },
+    "VASILISA_STANDALONE_Data/Managed/UnityEngine.InputModule.dll": {
+        "size": 23920,
+        "sha256": "a7ccf37838d7f40094024d9368ee6f41ca40fddae07c2b539f82f13183261462"
+    },
+    "VASILISA_STANDALONE_Data/Managed/UnityEngine.JSONSerializeModule.dll": {
+        "size": 22384,
+        "sha256": "9263ad983eaf542cdbdb7edf82bfb68cd3a923c64f1ca722e1dc7d2670e969de"
+    },
+    "VASILISA_STANDALONE_Data/Managed/UnityEngine.LocalizationModule.dll": {
+        "size": 21360,
+        "sha256": "c85ad278624f060cad5eff3887b67034b96bb32d2ed38aad537988dbabfee475"
+    },
+    "VASILISA_STANDALONE_Data/Managed/UnityEngine.NVIDIAModule.dll": {
+        "size": 34160,
+        "sha256": "4cefadbb0dffdd609e0d596392d137c69743772aa6eed450b9203d2319e64623"
+    },
+    "VASILISA_STANDALONE_Data/Managed/UnityEngine.ParticleSystemModule.dll": {
+        "size": 161648,
+        "sha256": "561878e88a8a0bd666dbf03e46a351274193b4409fa2c29d75e8e9803efe28f9"
+    },
+    "VASILISA_STANDALONE_Data/Managed/UnityEngine.PerformanceReportingModule.dll": {
+        "size": 20848,
+        "sha256": "40ada51e7b414ba1a37b818ec13b4dd981cdaec0c6a9900dee76ad8efede6678"
+    },
+    "VASILISA_STANDALONE_Data/Managed/UnityEngine.Physics2DModule.dll": {
+        "size": 141680,
+        "sha256": "0942993a00fe93e0ac0b023f3c794fcef98b53a49c94e029f793a5d2004fa634"
+    },
+    "VASILISA_STANDALONE_Data/Managed/UnityEngine.PhysicsModule.dll": {
+        "size": 138608,
+        "sha256": "977d318b5178610afc34b1f8a6c7a5e2530756270ddc14109034f5db62c1fe77"
+    },
+    "VASILISA_STANDALONE_Data/Managed/UnityEngine.ProfilerModule.dll": {
+        "size": 20336,
+        "sha256": "1c59753b0a8fd286979f0688ce3d1321ad8cc148fd42dfbf14564381b266bf06"
+    },
+    "VASILISA_STANDALONE_Data/Managed/UnityEngine.PropertiesModule.dll": {
+        "size": 155504,
+        "sha256": "e9d33faec597ff09a36427dcf962d68dcd855db29495518a77e19f7116a79423"
+    },
+    "VASILISA_STANDALONE_Data/Managed/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll": {
+        "size": 20336,
+        "sha256": "dd819c0a90ba2adee30ec22830bb0ba055e190b3fa99914bd27c36cdf579b652"
+    },
+    "VASILISA_STANDALONE_Data/Managed/UnityEngine.ScreenCaptureModule.dll": {
+        "size": 21360,
+        "sha256": "06f264d3f9520446ee9bb19e4100beafd1ae42a2d7a5c8876167ee3b290ccb46"
+    },
+    "VASILISA_STANDALONE_Data/Managed/UnityEngine.SharedInternalsModule.dll": {
+        "size": 33136,
+        "sha256": "67e4f230267288cbf16be542a8cc412e5b17d3701c3382492236f35ff08fea8b"
+    },
+    "VASILISA_STANDALONE_Data/Managed/UnityEngine.SpriteMaskModule.dll": {
+        "size": 22384,
+        "sha256": "176abb0798a6a9baaed93ebc03e03deca5902657b0140e1a440b207d08fd85cc"
+    },
+    "VASILISA_STANDALONE_Data/Managed/UnityEngine.SpriteShapeModule.dll": {
+        "size": 26480,
+        "sha256": "99582eb4a4ab9b6e12689316c9ec9904665b19572db89e21743988997c64b9b1"
+    },
+    "VASILISA_STANDALONE_Data/Managed/UnityEngine.StreamingModule.dll": {
+        "size": 20848,
+        "sha256": "351316010835a4b9805774ae43b270617fb27d960c4257f76fcdd542d6c11488"
+    },
+    "VASILISA_STANDALONE_Data/Managed/UnityEngine.SubstanceModule.dll": {
+        "size": 24944,
+        "sha256": "3148bab8703243ad3c0a75704d1507df580c78a9274669bcec68b3606e4d56ae"
+    },
+    "VASILISA_STANDALONE_Data/Managed/UnityEngine.SubsystemsModule.dll": {
+        "size": 35184,
+        "sha256": "cfe965ed8a5e95c344f05683d360ee3d4e6391241e9733720f712f40393380e2"
+    },
+    "VASILISA_STANDALONE_Data/Managed/UnityEngine.TerrainModule.dll": {
+        "size": 101232,
+        "sha256": "1c7c5ce16dabfb2ec9490750b5d731541bdb81a7b34d5dfbd31d1b560f45a7b0"
+    },
+    "VASILISA_STANDALONE_Data/Managed/UnityEngine.TerrainPhysicsModule.dll": {
+        "size": 21360,
+        "sha256": "3ea25d3ceedb7f9e5124a748eba3be1b124e6099f2d271c3dea702f6a2e46436"
+    },
+    "VASILISA_STANDALONE_Data/Managed/UnityEngine.TextCoreFontEngineModule.dll": {
+        "size": 72560,
+        "sha256": "9e3ee35b260f0788be82de73d2404684169eb7fde9b9b41f6432c600bc5b57e0"
+    },
+    "VASILISA_STANDALONE_Data/Managed/UnityEngine.TextCoreTextEngineModule.dll": {
+        "size": 249200,
+        "sha256": "3ac844d4cfd105aac4cdf213a043e08a3376c91e6307e14e1cdda6acdcbceae6"
+    },
+    "VASILISA_STANDALONE_Data/Managed/UnityEngine.TextRenderingModule.dll": {
+        "size": 39280,
+        "sha256": "82af207eef019afe008a4d4ae6cf1eee4c3b85dcc4f1928664addc37d892fee4"
+    },
+    "VASILISA_STANDALONE_Data/Managed/UnityEngine.TilemapModule.dll": {
+        "size": 46960,
+        "sha256": "91a2786275d3ed9777e8000d5dece70cc9783e620fed6307cd8af825afce4bfe"
+    },
+    "VASILISA_STANDALONE_Data/Managed/UnityEngine.TLSModule.dll": {
+        "size": 26992,
+        "sha256": "04fb3b30515239689c7967d743aa9d4816089f49054381e87e403bcb1c70619c"
+    },
+    "VASILISA_STANDALONE_Data/Managed/UnityEngine.UI.dll": {
+        "size": 265216,
+        "sha256": "74015ebf94eb50a81db5374c96fb9189bcf857b73d4a3f2ebf7fb4eb4aac306c"
+    },
+    "VASILISA_STANDALONE_Data/Managed/UnityEngine.UIElementsModule.dll": {
+        "size": 1536368,
+        "sha256": "f0c5efb78a34906be4be9e12820d3ab25d060fed937efe9ddf9e02b5c7bcb9e2"
+    },
+    "VASILISA_STANDALONE_Data/Managed/UnityEngine.UIModule.dll": {
+        "size": 36720,
+        "sha256": "a42ae614c9565661210f0ceb6003d703ab7c63b2940bb0c536edbbf2c132f6b0"
+    },
+    "VASILISA_STANDALONE_Data/Managed/UnityEngine.UmbraModule.dll": {
+        "size": 20336,
+        "sha256": "82e0bc66312588ee8d8026f2b0b8b23235f817b8ab45ee138cf2af20cbe2aa1c"
+    },
+    "VASILISA_STANDALONE_Data/Managed/UnityEngine.UnityAnalyticsCommonModule.dll": {
+        "size": 21360,
+        "sha256": "380258025b893c065dcebbc62b0326f9863ecabc122691fd6607b84645fb1f74"
+    },
+    "VASILISA_STANDALONE_Data/Managed/UnityEngine.UnityAnalyticsModule.dll": {
+        "size": 44912,
+        "sha256": "9694ec19af14252a93522c2494bc8bef42d468ecd5c408ad491c7bd7e5d59f29"
+    },
+    "VASILISA_STANDALONE_Data/Managed/UnityEngine.UnityConnectModule.dll": {
+        "size": 22384,
+        "sha256": "dcfe3c5e7ff3777e67b8c60e90b7d01f05fd1c523e31bc2dd040dcfa0a6ecf97"
+    },
+    "VASILISA_STANDALONE_Data/Managed/UnityEngine.UnityCurlModule.dll": {
+        "size": 21872,
+        "sha256": "d8d8c41b1be942c2e43ab3c6bb1e5022aba67d66542e3f3295d404798ce3fa13"
+    },
+    "VASILISA_STANDALONE_Data/Managed/UnityEngine.UnityTestProtocolModule.dll": {
+        "size": 20336,
+        "sha256": "1a78aa27ed08dfce68fdfb29228d9d3602d41dc0f6386874e0604c8ab05ed52b"
+    },
+    "VASILISA_STANDALONE_Data/Managed/UnityEngine.UnityWebRequestAssetBundleModule.dll": {
+        "size": 23408,
+        "sha256": "ad43cbad81eb0c67892589d9aa4543d5d10a3ffaeead33f20a241e9576655c33"
+    },
+    "VASILISA_STANDALONE_Data/Managed/UnityEngine.UnityWebRequestAudioModule.dll": {
+        "size": 22896,
+        "sha256": "01fea7cc9997d6d874d3311f7edc122f1b3f108a4283055aacecfecdcbade0e9"
+    },
+    "VASILISA_STANDALONE_Data/Managed/UnityEngine.UnityWebRequestModule.dll": {
+        "size": 58736,
+        "sha256": "a1ae7f36ca27b3a06c22dbc40ede68cd7ebdab90abd66c03d44b45fa4c5edb54"
+    },
+    "VASILISA_STANDALONE_Data/Managed/UnityEngine.UnityWebRequestTextureModule.dll": {
+        "size": 21872,
+        "sha256": "9a99cac7a22f72b22b802f4f759659cd71821aeee576e93a77a1b43cdcc4d8fc"
+    },
+    "VASILISA_STANDALONE_Data/Managed/UnityEngine.UnityWebRequestWWWModule.dll": {
+        "size": 31600,
+        "sha256": "12e3ed86205185b881f5a67d8782f884446f4beb9aaec9898b868bc4913d73f0"
+    },
+    "VASILISA_STANDALONE_Data/Managed/UnityEngine.VehiclesModule.dll": {
+        "size": 24432,
+        "sha256": "4697199e6c30aae8af5c9e6992ef751f9233c974d6969ebfb0df9a2820fb9098"
+    },
+    "VASILISA_STANDALONE_Data/Managed/UnityEngine.VFXModule.dll": {
+        "size": 58736,
+        "sha256": "30f5e84be53ecaefa2e42903e07411a4e9f40c2d02d53a28172926a8c55f4a79"
+    },
+    "VASILISA_STANDALONE_Data/Managed/UnityEngine.VideoModule.dll": {
+        "size": 41328,
+        "sha256": "3ae041e8d33ca86618a23c2a7060f8840e5fd11ad2026f9aa7a4a1dca8ac00da"
+    },
+    "VASILISA_STANDALONE_Data/Managed/UnityEngine.VirtualTexturingModule.dll": {
+        "size": 36208,
+        "sha256": "c5947ba61f41a7ba59c6b2b3ec23dce8d52ce998f95e4cd0fc46218d204c0803"
+    },
+    "VASILISA_STANDALONE_Data/Managed/UnityEngine.VRModule.dll": {
+        "size": 26992,
+        "sha256": "77e0dfea0b031d3caa8c55bce23311d1a91d6b045a3dc90b41a1432ebc8c6061"
+    },
+    "VASILISA_STANDALONE_Data/Managed/UnityEngine.WindModule.dll": {
+        "size": 21360,
+        "sha256": "8916f128a6b4c5aa7f49f549fff9c52b0c1424f8225fc3841bda939f9eb2eccb"
+    },
+    "VASILISA_STANDALONE_Data/Managed/UnityEngine.XRModule.dll": {
+        "size": 71024,
+        "sha256": "5d661d7f64a76845a90a1e1b6c8d82104dddf0ddd87f5ed937935acace30d117"
+    },
+    "VASILISA_STANDALONE_Data/Managed/websocket-sharp.dll": {
+        "size": 244736,
+        "sha256": "e57b964eeb264945c4c133912a61fbbbb793d697b5cf76a5c4ac97341a2659b2"
+    },
+    "VASILISA_STANDALONE_Data/Plugins/x86_64/lib_burst_generated.dll": {
+        "size": 91136,
+        "sha256": "c212e2ce40cc8e63988b8a7de571601651e7e7f898490a13d5d89856bd2daeb7"
+    },
+    "VASILISA_STANDALONE_Data/Resources/unity default resources": {
+        "size": 1564240,
+        "sha256": "a11e3e24520676183b3750564b4d9f5a90e8f41fd3523cbfb0c49f3989453da2"
+    },
+    "VASILISA_STANDALONE_Data/Resources/unity_builtin_extra": {
+        "size": 393580,
+        "sha256": "d3bd2d06088e9cc2e757b008f638ef73992e1541792ddd0426a841031f45501f"
+    }
+}
